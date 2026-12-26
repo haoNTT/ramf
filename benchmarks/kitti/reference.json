@@ -1,0 +1,920 @@
+{
+ "known": {
+  "LiDAR only": {
+   "mAP": 0.792737,
+   "rAP": 0.876742,
+   "HRMR": 0.189982,
+   "MR": 0.34826,
+   "ECE": 0.038729,
+   "SR": 0.15394
+  },
+  "Camera only": {
+   "mAP": 0.700792,
+   "rAP": 0.82782,
+   "HRMR": 0.207295,
+   "MR": 0.385217,
+   "ECE": 0.068031,
+   "SR": 0.131922
+  },
+  "Evidential (DS)": {
+   "mAP": 0.868988,
+   "rAP": 0.939961,
+   "HRMR": 0.122576,
+   "MR": 0.258236,
+   "ECE": 0.025365,
+   "SR": 0.096114
+  },
+  "ProbEn": {
+   "mAP": 0.888262,
+   "rAP": 0.949857,
+   "HRMR": 0.081025,
+   "MR": 0.19737,
+   "ECE": 0.022782,
+   "SR": 0.075403
+  },
+  "Score averaging": {
+   "mAP": 0.896111,
+   "rAP": 0.954983,
+   "HRMR": 0.071791,
+   "MR": 0.19562,
+   "ECE": 0.025201,
+   "SR": 0.075485
+  },
+  "Gating network": {
+   "mAP": 0.877553,
+   "rAP": 0.938464,
+   "HRMR": 0.103093,
+   "MR": 0.220826,
+   "ECE": 0.021218,
+   "SR": 0.082761
+  },
+  "Concat-MLP": {
+   "mAP": 0.908802,
+   "rAP": 0.955979,
+   "HRMR": 0.075577,
+   "MR": 0.159533,
+   "ECE": 0.015646,
+   "SR": 0.085252
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.909571,
+   "rAP": 0.958327,
+   "HRMR": 0.069344,
+   "MR": 0.160114,
+   "ECE": 0.017054,
+   "SR": 0.083295
+  },
+  "CMA-Fusion": {
+   "mAP": 0.910238,
+   "rAP": 0.957348,
+   "HRMR": 0.070175,
+   "MR": 0.155996,
+   "ECE": 0.021007,
+   "SR": 0.084767
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.908223,
+   "rAP": 0.959321,
+   "HRMR": 0.067267,
+   "MR": 0.161571,
+   "ECE": 0.013703,
+   "SR": 0.086473
+  },
+  "RAMF": {
+   "mAP": 0.906522,
+   "rAP": 0.956557,
+   "HRMR": 0.073777,
+   "MR": 0.166224,
+   "ECE": 0.020996,
+   "SR": 0.074973
+  },
+  "No silence evidence": {
+   "mAP": 0.876637,
+   "rAP": 0.941101,
+   "HRMR": 0.09289,
+   "MR": 0.210145,
+   "ECE": 0.024407,
+   "SR": 0.077251
+  },
+  "No trajectory stream": {
+   "mAP": 0.889134,
+   "rAP": 0.948858,
+   "HRMR": 0.085688,
+   "MR": 0.200705,
+   "ECE": 0.020232,
+   "SR": 0.122684
+  },
+  "Constant reliability": {
+   "mAP": 0.898531,
+   "rAP": 0.954564,
+   "HRMR": 0.076131,
+   "MR": 0.179174,
+   "ECE": 0.023837,
+   "SR": 0.079742
+  },
+  "No scene statistics": {
+   "mAP": 0.901498,
+   "rAP": 0.954589,
+   "HRMR": 0.072899,
+   "MR": 0.170923,
+   "ECE": 0.023216,
+   "SR": 0.073103
+  },
+  "No reliability loss": {
+   "mAP": 0.907541,
+   "rAP": 0.955449,
+   "HRMR": 0.075392,
+   "MR": 0.16258,
+   "ECE": 0.020265,
+   "SR": 0.07954
+  },
+  "Unbounded weights": {
+   "mAP": 0.907033,
+   "rAP": 0.955678,
+   "HRMR": 0.074054,
+   "MR": 0.162024,
+   "ECE": 0.017992,
+   "SR": 0.080379
+  }
+ },
+ "known_neutral": {
+  "LiDAR only": {
+   "mAP": 0.792084,
+   "rAP": 0.854042,
+   "HRMR": 0.269621,
+   "MR": 0.352378,
+   "ECE": 0.038729,
+   "SR": 0.15841
+  },
+  "Camera only": {
+   "mAP": 0.701563,
+   "rAP": 0.808685,
+   "HRMR": 0.239612,
+   "MR": 0.381897,
+   "ECE": 0.068031,
+   "SR": 0.133393
+  },
+  "Evidential (DS)": {
+   "mAP": 0.87172,
+   "rAP": 0.925339,
+   "HRMR": 0.145429,
+   "MR": 0.233966,
+   "ECE": 0.025365,
+   "SR": 0.08892
+  },
+  "ProbEn": {
+   "mAP": 0.890734,
+   "rAP": 0.939799,
+   "HRMR": 0.09903,
+   "MR": 0.18795,
+   "ECE": 0.022782,
+   "SR": 0.074777
+  },
+  "Score averaging": {
+   "mAP": 0.898629,
+   "rAP": 0.945095,
+   "HRMR": 0.096722,
+   "MR": 0.179457,
+   "ECE": 0.025201,
+   "SR": 0.070335
+  },
+  "Gating network": {
+   "mAP": 0.878738,
+   "rAP": 0.925391,
+   "HRMR": 0.139751,
+   "MR": 0.219364,
+   "ECE": 0.021218,
+   "SR": 0.082336
+  },
+  "Concat-MLP": {
+   "mAP": 0.908677,
+   "rAP": 0.945741,
+   "HRMR": 0.099677,
+   "MR": 0.157721,
+   "ECE": 0.015646,
+   "SR": 0.086091
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.909549,
+   "rAP": 0.948281,
+   "HRMR": 0.095522,
+   "MR": 0.159131,
+   "ECE": 0.017054,
+   "SR": 0.08408
+  },
+  "CMA-Fusion": {
+   "mAP": 0.910026,
+   "rAP": 0.946043,
+   "HRMR": 0.101062,
+   "MR": 0.154138,
+   "ECE": 0.021007,
+   "SR": 0.085595
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.909838,
+   "rAP": 0.952127,
+   "HRMR": 0.085226,
+   "MR": 0.157654,
+   "ECE": 0.013703,
+   "SR": 0.086843
+  },
+  "RAMF": {
+   "mAP": 0.906879,
+   "rAP": 0.947964,
+   "HRMR": 0.095799,
+   "MR": 0.163805,
+   "ECE": 0.020996,
+   "SR": 0.075245
+  },
+  "No silence evidence": {
+   "mAP": 0.878583,
+   "rAP": 0.929576,
+   "HRMR": 0.114081,
+   "MR": 0.20313,
+   "ECE": 0.024407,
+   "SR": 0.076826
+  },
+  "No trajectory stream": {
+   "mAP": 0.889314,
+   "rAP": 0.937775,
+   "HRMR": 0.122392,
+   "MR": 0.200365,
+   "ECE": 0.020232,
+   "SR": 0.123719
+  },
+  "Constant reliability": {
+   "mAP": 0.899931,
+   "rAP": 0.945629,
+   "HRMR": 0.098523,
+   "MR": 0.175484,
+   "ECE": 0.023837,
+   "SR": 0.079562
+  },
+  "No scene statistics": {
+   "mAP": 0.902246,
+   "rAP": 0.945787,
+   "HRMR": 0.09603,
+   "MR": 0.169122,
+   "ECE": 0.023216,
+   "SR": 0.073507
+  },
+  "No reliability loss": {
+   "mAP": 0.907218,
+   "rAP": 0.945838,
+   "HRMR": 0.100693,
+   "MR": 0.161545,
+   "ECE": 0.020265,
+   "SR": 0.079371
+  },
+  "Unbounded weights": {
+   "mAP": 0.90677,
+   "rAP": 0.945243,
+   "HRMR": 0.099307,
+   "MR": 0.160696,
+   "ECE": 0.017992,
+   "SR": 0.081268
+  }
+ },
+ "held_out": {
+  "Evidential (DS)": {
+   "mAP": 0.873768,
+   "HRMR": 0.120499,
+   "MR": 0.255366
+  },
+  "ProbEn": {
+   "mAP": 0.892289,
+   "HRMR": 0.07687,
+   "MR": 0.193059
+  },
+  "Score averaging": {
+   "mAP": 0.899582,
+   "HRMR": 0.066482,
+   "MR": 0.193175
+  },
+  "Gating network": {
+   "mAP": 0.849132,
+   "HRMR": 0.137535,
+   "MR": 0.274452
+  },
+  "Concat-MLP": {
+   "mAP": 0.897527,
+   "HRMR": 0.08705,
+   "MR": 0.184968
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.896771,
+   "HRMR": 0.081994,
+   "MR": 0.18428
+  },
+  "CMA-Fusion": {
+   "mAP": 0.892826,
+   "HRMR": 0.090097,
+   "MR": 0.192109
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.896148,
+   "HRMR": 0.079432,
+   "MR": 0.187685
+  },
+  "RAMF": {
+   "mAP": 0.899901,
+   "HRMR": 0.07403,
+   "MR": 0.174846
+  },
+  "No silence evidence": {
+   "mAP": 0.873335,
+   "HRMR": 0.100693,
+   "MR": 0.221379
+  },
+  "No trajectory stream": {
+   "mAP": 0.87893,
+   "HRMR": 0.082064,
+   "MR": 0.224174
+  },
+  "Constant reliability": {
+   "mAP": 0.897026,
+   "HRMR": 0.075208,
+   "MR": 0.182929
+  },
+  "No scene statistics": {
+   "mAP": 0.900262,
+   "HRMR": 0.071676,
+   "MR": 0.173355
+  },
+  "No reliability loss": {
+   "mAP": 0.898452,
+   "HRMR": 0.078255,
+   "MR": 0.178196
+  },
+  "Unbounded weights": {
+   "mAP": 0.894059,
+   "HRMR": 0.088504,
+   "MR": 0.184404
+  }
+ },
+ "held_out_neutral": {
+  "Evidential (DS)": {
+   "mAP": 0.876462,
+   "HRMR": 0.142313,
+   "MR": 0.228034
+  },
+  "ProbEn": {
+   "mAP": 0.894785,
+   "HRMR": 0.091413,
+   "MR": 0.182366
+  },
+  "Score averaging": {
+   "mAP": 0.902243,
+   "HRMR": 0.090374,
+   "MR": 0.172869
+  },
+  "Gating network": {
+   "mAP": 0.851323,
+   "HRMR": 0.192244,
+   "MR": 0.270506
+  },
+  "Concat-MLP": {
+   "mAP": 0.897616,
+   "HRMR": 0.116205,
+   "MR": 0.183809
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.897129,
+   "HRMR": 0.111773,
+   "MR": 0.182682
+  },
+  "CMA-Fusion": {
+   "mAP": 0.893385,
+   "HRMR": 0.117244,
+   "MR": 0.189484
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.897502,
+   "HRMR": 0.103186,
+   "MR": 0.185022
+  },
+  "RAMF": {
+   "mAP": 0.90064,
+   "HRMR": 0.100069,
+   "MR": 0.172352
+  },
+  "No silence evidence": {
+   "mAP": 0.875361,
+   "HRMR": 0.123476,
+   "MR": 0.209968
+  },
+  "No trajectory stream": {
+   "mAP": 0.879836,
+   "HRMR": 0.121399,
+   "MR": 0.220066
+  },
+  "Constant reliability": {
+   "mAP": 0.898642,
+   "HRMR": 0.101108,
+   "MR": 0.17781
+  },
+  "No scene statistics": {
+   "mAP": 0.901231,
+   "HRMR": 0.097645,
+   "MR": 0.170151
+  },
+  "No reliability loss": {
+   "mAP": 0.898697,
+   "HRMR": 0.104709,
+   "MR": 0.177517
+  },
+  "Unbounded weights": {
+   "mAP": 0.893658,
+   "HRMR": 0.110734,
+   "MR": 0.183462
+  }
+ },
+ "detector_unseen_known": {
+  "Evidential (DS)": {
+   "mAP": 0.873756,
+   "HRMR": 0.121693,
+   "MR": 0.260448
+  },
+  "ProbEn": {
+   "mAP": 0.893277,
+   "HRMR": 0.086546,
+   "MR": 0.210554
+  },
+  "Score averaging": {
+   "mAP": 0.90129,
+   "HRMR": 0.071051,
+   "MR": 0.206894
+  },
+  "Gating network": {
+   "mAP": 0.882157,
+   "HRMR": 0.11678,
+   "MR": 0.239034
+  },
+  "Concat-MLP": {
+   "mAP": 0.911321,
+   "HRMR": 0.087906,
+   "MR": 0.186204
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.914004,
+   "HRMR": 0.084732,
+   "MR": 0.18604
+  },
+  "CMA-Fusion": {
+   "mAP": 0.912941,
+   "HRMR": 0.077475,
+   "MR": 0.179426
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.910906,
+   "HRMR": 0.075208,
+   "MR": 0.189388
+  },
+  "RAMF": {
+   "mAP": 0.910094,
+   "HRMR": 0.081481,
+   "MR": 0.189281
+  }
+ },
+ "detector_unseen_held_out": {
+  "Evidential (DS)": {
+   "mAP": 0.875282,
+   "HRMR": 0.123016,
+   "MR": 0.258329
+  },
+  "ProbEn": {
+   "mAP": 0.894164,
+   "HRMR": 0.082766,
+   "MR": 0.208971
+  },
+  "Score averaging": {
+   "mAP": 0.901967,
+   "HRMR": 0.068594,
+   "MR": 0.20459
+  },
+  "Gating network": {
+   "mAP": 0.851151,
+   "HRMR": 0.148299,
+   "MR": 0.291325
+  },
+  "Concat-MLP": {
+   "mAP": 0.901262,
+   "HRMR": 0.105442,
+   "MR": 0.208119
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.899866,
+   "HRMR": 0.094558,
+   "MR": 0.209094
+  },
+  "CMA-Fusion": {
+   "mAP": 0.896827,
+   "HRMR": 0.097619,
+   "MR": 0.210748
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.900037,
+   "HRMR": 0.087982,
+   "MR": 0.208613
+  },
+  "RAMF": {
+   "mAP": 0.902232,
+   "HRMR": 0.086395,
+   "MR": 0.199654
+  }
+ },
+ "distance_known": {
+  "Evidential (DS)": {
+   "mAP": 0.835883,
+   "HRMR": 0.138504,
+   "MR": 0.280703
+  },
+  "ProbEn": {
+   "mAP": 0.857106,
+   "HRMR": 0.102262,
+   "MR": 0.220326
+  },
+  "Score averaging": {
+   "mAP": 0.864944,
+   "HRMR": 0.092336,
+   "MR": 0.221742
+  },
+  "Gating network": {
+   "mAP": 0.8462,
+   "HRMR": 0.1265,
+   "MR": 0.245095
+  },
+  "Concat-MLP": {
+   "mAP": 0.87842,
+   "HRMR": 0.097138,
+   "MR": 0.185804
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.878372,
+   "HRMR": 0.092475,
+   "MR": 0.186555
+  },
+  "CMA-Fusion": {
+   "mAP": 0.879676,
+   "HRMR": 0.090905,
+   "MR": 0.181897
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.877943,
+   "HRMR": 0.087719,
+   "MR": 0.187384
+  },
+  "RAMF": {
+   "mAP": 0.875464,
+   "HRMR": 0.095337,
+   "MR": 0.192145
+  }
+ },
+ "distance_held_out": {
+  "Evidential (DS)": {
+   "mAP": 0.834023,
+   "HRMR": 0.138158,
+   "MR": 0.282427
+  },
+  "ProbEn": {
+   "mAP": 0.85468,
+   "HRMR": 0.099377,
+   "MR": 0.220236
+  },
+  "Score averaging": {
+   "mAP": 0.862221,
+   "HRMR": 0.08795,
+   "MR": 0.224637
+  },
+  "Gating network": {
+   "mAP": 0.814438,
+   "HRMR": 0.157133,
+   "MR": 0.298008
+  },
+  "Concat-MLP": {
+   "mAP": 0.866332,
+   "HRMR": 0.103324,
+   "MR": 0.204115
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.865402,
+   "HRMR": 0.099169,
+   "MR": 0.203961
+  },
+  "CMA-Fusion": {
+   "mAP": 0.862641,
+   "HRMR": 0.102701,
+   "MR": 0.208647
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.865217,
+   "HRMR": 0.093975,
+   "MR": 0.20664
+  },
+  "RAMF": {
+   "mAP": 0.866616,
+   "HRMR": 0.094668,
+   "MR": 0.197545
+  }
+ },
+ "half_distance_known": {
+  "Evidential (DS)": {
+   "mAP": 0.809869,
+   "HRMR": 0.154894,
+   "MR": 0.300751
+  },
+  "ProbEn": {
+   "mAP": 0.833157,
+   "HRMR": 0.118883,
+   "MR": 0.238007
+  },
+  "Score averaging": {
+   "mAP": 0.840078,
+   "HRMR": 0.108726,
+   "MR": 0.241662
+  },
+  "Gating network": {
+   "mAP": 0.821716,
+   "HRMR": 0.143398,
+   "MR": 0.263702
+  },
+  "Concat-MLP": {
+   "mAP": 0.853567,
+   "HRMR": 0.11108,
+   "MR": 0.203557
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.853293,
+   "HRMR": 0.109511,
+   "MR": 0.204607
+  },
+  "CMA-Fusion": {
+   "mAP": 0.854276,
+   "HRMR": 0.106741,
+   "MR": 0.200021
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.852853,
+   "HRMR": 0.102539,
+   "MR": 0.204993
+  },
+  "RAMF": {
+   "mAP": 0.850908,
+   "HRMR": 0.112235,
+   "MR": 0.211319
+  }
+ },
+ "half_distance_held_out": {
+  "Evidential (DS)": {
+   "mAP": 0.804408,
+   "HRMR": 0.161011,
+   "MR": 0.307752
+  },
+  "ProbEn": {
+   "mAP": 0.827291,
+   "HRMR": 0.119806,
+   "MR": 0.24143
+  },
+  "Score averaging": {
+   "mAP": 0.833879,
+   "HRMR": 0.107687,
+   "MR": 0.246912
+  },
+  "Gating network": {
+   "mAP": 0.785791,
+   "HRMR": 0.177632,
+   "MR": 0.317511
+  },
+  "Concat-MLP": {
+   "mAP": 0.840813,
+   "HRMR": 0.121053,
+   "MR": 0.221032
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.840381,
+   "HRMR": 0.115928,
+   "MR": 0.219464
+  },
+  "CMA-Fusion": {
+   "mAP": 0.8371,
+   "HRMR": 0.119598,
+   "MR": 0.225571
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.839644,
+   "HRMR": 0.111773,
+   "MR": 0.223417
+  },
+  "RAMF": {
+   "mAP": 0.840935,
+   "HRMR": 0.116967,
+   "MR": 0.218823
+  }
+ },
+ "overlap_3d_known": {
+  "Evidential (DS)": {
+   "mAP": 0.546308,
+   "HRMR": 0.3735,
+   "MR": 0.531604
+  },
+  "ProbEn": {
+   "mAP": 0.562911,
+   "HRMR": 0.35711,
+   "MR": 0.504272
+  },
+  "Score averaging": {
+   "mAP": 0.55515,
+   "HRMR": 0.343259,
+   "MR": 0.516703
+  },
+  "Gating network": {
+   "mAP": 0.54769,
+   "HRMR": 0.388827,
+   "MR": 0.527172
+  },
+  "Concat-MLP": {
+   "mAP": 0.55913,
+   "HRMR": 0.346214,
+   "MR": 0.514361
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.55699,
+   "HRMR": 0.359926,
+   "MR": 0.519894
+  },
+  "CMA-Fusion": {
+   "mAP": 0.560703,
+   "HRMR": 0.359649,
+   "MR": 0.511437
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.556786,
+   "HRMR": 0.327054,
+   "MR": 0.516466
+  },
+  "RAMF": {
+   "mAP": 0.563733,
+   "HRMR": 0.364543,
+   "MR": 0.50315
+  }
+ },
+ "overlap_3d_held_out": {
+  "Evidential (DS)": {
+   "mAP": 0.541614,
+   "HRMR": 0.385042,
+   "MR": 0.541654
+  },
+  "ProbEn": {
+   "mAP": 0.559367,
+   "HRMR": 0.365305,
+   "MR": 0.509535
+  },
+  "Score averaging": {
+   "mAP": 0.550887,
+   "HRMR": 0.349377,
+   "MR": 0.522429
+  },
+  "Gating network": {
+   "mAP": 0.535863,
+   "HRMR": 0.411981,
+   "MR": 0.563511
+  },
+  "Concat-MLP": {
+   "mAP": 0.552388,
+   "HRMR": 0.364058,
+   "MR": 0.524251
+  },
+  "AFW-Net-Adapted": {
+   "mAP": 0.553012,
+   "HRMR": 0.365859,
+   "MR": 0.526189
+  },
+  "CMA-Fusion": {
+   "mAP": 0.552884,
+   "HRMR": 0.367798,
+   "MR": 0.525641
+  },
+  "GTCS-Fusion": {
+   "mAP": 0.55055,
+   "HRMR": 0.34169,
+   "MR": 0.528328
+  },
+  "RAMF": {
+   "mAP": 0.558314,
+   "HRMR": 0.375693,
+   "MR": 0.510014
+  }
+ },
+ "safety": {
+  "Evidential (DS)": {
+   "MR/ttc2": 0.093124,
+   "MR/ttc3": 0.150185,
+   "MR/path": 0.073482,
+   "MR/path_vru": 0.118143
+  },
+  "ProbEn": {
+   "MR/ttc2": 0.078097,
+   "MR/ttc3": 0.122231,
+   "MR/path": 0.050053,
+   "MR/path_vru": 0.062236
+  },
+  "Score averaging": {
+   "MR/ttc2": 0.084472,
+   "MR/ttc3": 0.115374,
+   "MR/path": 0.042599,
+   "MR/path_vru": 0.059072
+  },
+  "Gating network": {
+   "MR/ttc2": 0.084472,
+   "MR/ttc3": 0.132806,
+   "MR/path": 0.054313,
+   "MR/path_vru": 0.075738
+  },
+  "Concat-MLP": {
+   "MR/ttc2": 0.077914,
+   "MR/ttc3": 0.101609,
+   "MR/path": 0.038871,
+   "MR/path_vru": 0.056962
+  },
+  "AFW-Net-Adapted": {
+   "MR/ttc2": 0.069809,
+   "MR/ttc3": 0.095833,
+   "MR/path": 0.038339,
+   "MR/path_vru": 0.055907
+  },
+  "CMA-Fusion": {
+   "MR/ttc2": 0.071448,
+   "MR/ttc3": 0.096282,
+   "MR/path": 0.034185,
+   "MR/path_vru": 0.050844
+  },
+  "GTCS-Fusion": {
+   "MR/ttc2": 0.075638,
+   "MR/ttc3": 0.098286,
+   "MR/path": 0.035463,
+   "MR/path_vru": 0.05
+  },
+  "RAMF": {
+   "MR/ttc2": 0.069444,
+   "MR/ttc3": 0.097389,
+   "MR/path": 0.038871,
+   "MR/path_vru": 0.054852
+  }
+ },
+ "safety_neutral": {
+  "Evidential (DS)": {
+   "MR/ttc2": 0.090392,
+   "MR/ttc3": 0.147284,
+   "MR/path": 0.084132,
+   "MR/path_vru": 0.122363
+  },
+  "ProbEn": {
+   "MR/ttc2": 0.076958,
+   "MR/ttc3": 0.121704,
+   "MR/path": 0.062833,
+   "MR/path_vru": 0.072785
+  },
+  "Score averaging": {
+   "MR/ttc2": 0.07377,
+   "MR/ttc3": 0.108518,
+   "MR/path": 0.05804,
+   "MR/path_vru": 0.081224
+  },
+  "Gating network": {
+   "MR/ttc2": 0.08898,
+   "MR/ttc3": 0.140533,
+   "MR/path": 0.067199,
+   "MR/path_vru": 0.089873
+  },
+  "Concat-MLP": {
+   "MR/ttc2": 0.084836,
+   "MR/ttc3": 0.10981,
+   "MR/path": 0.049095,
+   "MR/path_vru": 0.07384
+  },
+  "AFW-Net-Adapted": {
+   "MR/ttc2": 0.077004,
+   "MR/ttc3": 0.10298,
+   "MR/path": 0.04984,
+   "MR/path_vru": 0.075527
+  },
+  "CMA-Fusion": {
+   "MR/ttc2": 0.07878,
+   "MR/ttc3": 0.104272,
+   "MR/path": 0.046965,
+   "MR/path_vru": 0.071308
+  },
+  "GTCS-Fusion": {
+   "MR/ttc2": 0.080146,
+   "MR/ttc3": 0.104193,
+   "MR/path": 0.044728,
+   "MR/path_vru": 0.067089
+  },
+  "RAMF": {
+   "MR/ttc2": 0.071767,
+   "MR/ttc3": 0.101899,
+   "MR/path": 0.047391,
+   "MR/path_vru": 0.062236
+  }
+ }
+}
